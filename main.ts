@@ -1,11 +1,11 @@
-// One Line Only: Your Cat's Honest Review of You — written by a tiny program for the make.fun contest.
-// The program writes the entry to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
+// One Line Only: Your Cat's Honest Review of You — the honest review your cat would give you as its human.
+// The program writes the line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
 import { writeFileSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 function entry(): string {
-  return "Food service is slow, every door is shut, my bed is a warm laptop, and the 3 a.m. zoomies curfew is frankly illegal.";
+  return "Food service is slow, every door is shut, my bed is a warm laptop, and the 3 a.m. zoomies ban is frankly illegal.";
 }
 
 function main(): void {
